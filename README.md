@@ -1,7 +1,5 @@
-### Hi there 👋
+Hello,
 
-I'm a full stack developer who enjoys creating immersive UI, intuitive UX, and efficient API's. 
+I'm a software engineer focused on agentic systems, engineering harnesses, and autonomous software delivery.
 
-- View my [linkedin profile](https://www.linkedin.com/in/cjogles/) to see my work experience.
-
-- Looking forward to working with you.
+Connect with me on [LinkedIn](https://www.linkedin.com/in/cjogles/).
